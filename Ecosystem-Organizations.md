@@ -1,13 +1,13 @@
 # Civic Tech
 
-## Skills Building
+### Skills Building
 
 * OpenDataSTL
 * LaunchCode
 * Coder Girl
 * Hands Up United Tech Impact Program
 
-## Startups/Innovation
+### Startups/Innovation
 
 * Skandalaris Center
 
