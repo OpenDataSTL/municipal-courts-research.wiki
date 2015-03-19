@@ -23,3 +23,7 @@
 # Racial Justice
 
 * Ferguson Commission
+* Urban League
+* Washington University in St. Louis
+* University of Missouri - St. Louis
+* St. Louis University
