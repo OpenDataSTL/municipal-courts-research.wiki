@@ -4,6 +4,8 @@
 
 [How St. Louis County Missouri Profits from Poverty - Sep 3, 2014](http://www.washingtonpost.com/news/the-watch/wp/2014/09/03/how-st-louis-county-missouri-profits-from-poverty/)
 
+[Municipal Court Improvement Committee Formed by Local Judges - Sep 17, 2014](http://www.stltoday.com/news/local/crime-and-courts/judges-propose-wide-reform-of-st-louis-county-s-municipal/article_02b3b9e9-7666-54dd-ad90-37441af32176.html)
+
 [Better Together Municipal Courts Research - Oct 2014](http://www.bettertogetherstl.com/studies/public-safety/municipal-courts-report)
 
 [MO Atty General Sues 13 Municipalities for Collecting More Than 30% Revenue from Traffic Fines - Dec 19, 2014](http://www.stltoday.com/news/local/crime-and-courts/koster-sues-st-louis-county-municipalities-over-court-fees/article_09652317-c932-55b3-ab1d-f1e0bc478c0b.html)
