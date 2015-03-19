@@ -1,6 +1,6 @@
-10/20/2014 Letter of Intent on civic engagement and tech for municipal court reform submitted to MacArthur Foundation/Living Cities
+**10/20/2014** Letter of Intent on civic engagement and tech for municipal court reform submitted to MacArthur Foundation/Living Cities
 
-12/10/2014 Letter #2 with refined approach submitted to MacArthur Foundation/Living Cities
+**12/10/2014** Letter #2 with refined approach submitted to MacArthur Foundation/Living Cities
 
 12/2014 Follow-up questions and correspondence with funding team and St. Louis County
 
