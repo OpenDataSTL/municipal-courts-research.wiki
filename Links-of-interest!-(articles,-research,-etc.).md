@@ -1,9 +1,18 @@
-[Better Together Municipal Courts Research](http://www.bettertogetherstl.com/studies/public-safety/municipal-courts-report)
+[Arch City Defenders White Paper - Aug 12, 2014](http://03a5010.netsolhost.com/WordPress/wp-content/uploads/2014/11/ArchCity-Defenders-Municipal-Courts-Whitepaper.pdf)
 
-[How St. Louis County Missouri Profits from Poverty](http://www.washingtonpost.com/news/the-watch/wp/2014/09/03/how-st-louis-county-missouri-profits-from-poverty/)
+[Driving While Black in Ferguson - Aug 14, 2014](http://www.newsweek.com/ferguson-profiling-police-courts-shooting-264744)
 
-[Judge Brockmeyer Resignations](http://www.bizjournals.com/stlouis/morning_call/2015/03/brockmeyer-resigns-from-fifth-post.html)
+[How St. Louis County Missouri Profits from Poverty - Sep 3, 2014](http://www.washingtonpost.com/news/the-watch/wp/2014/09/03/how-st-louis-county-missouri-profits-from-poverty/)
 
-[Arch City Defenders "debtors prisons" suit (NPR article)](http://www.npr.org/blogs/codeswitch/2015/02/08/384332798/civil-rights-attorneys-sue-ferguson-over-debtors-prisons)
+[Better Together Municipal Courts Research - Oct 2014](http://www.bettertogetherstl.com/studies/public-safety/municipal-courts-report)
+
+[MO Atty General Sues 13 Municipalities for Collecting More Than 30% Revenue from Traffic Fines](http://www.stltoday.com/news/local/crime-and-courts/koster-sues-st-louis-county-municipalities-over-court-fees/article_09652317-c932-55b3-ab1d-f1e0bc478c0b.html)
+
+[Arch City Defenders "debtors prisons" suit (NPR article) - Feb 8, 2015](http://www.npr.org/blogs/codeswitch/2015/02/08/384332798/civil-rights-attorneys-sue-ferguson-over-debtors-prisons)
+
+[Municipal Courts Work Hard to Operate in Secret - Mar 15, 2015](http://www.stltoday.com/news/local/crime-and-courts/municipal-courts-operate-in-secret-and-work-hard-to-keep/article_785bb87d-0b44-5d8f-a4e4-1de3ea38321a.html)
+
+[Judge Brockmeyer Resignations - Mar 17,2015](http://www.bizjournals.com/stlouis/morning_call/2015/03/brockmeyer-resigns-from-fifth-post.html)
+
 
 [County Law Enforcement Wiki](https://www.reddit.com/r/StLouisMapData/wiki/county_law_enforcement)
