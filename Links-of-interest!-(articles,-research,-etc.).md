@@ -6,7 +6,7 @@
 
 [Better Together Municipal Courts Research - Oct 2014](http://www.bettertogetherstl.com/studies/public-safety/municipal-courts-report)
 
-[MO Atty General Sues 13 Municipalities for Collecting More Than 30% Revenue from Traffic Fines](http://www.stltoday.com/news/local/crime-and-courts/koster-sues-st-louis-county-municipalities-over-court-fees/article_09652317-c932-55b3-ab1d-f1e0bc478c0b.html)
+[MO Atty General Sues 13 Municipalities for Collecting More Than 30% Revenue from Traffic Fines - Dec 19, 2014](http://www.stltoday.com/news/local/crime-and-courts/koster-sues-st-louis-county-municipalities-over-court-fees/article_09652317-c932-55b3-ab1d-f1e0bc478c0b.html)
 
 [Arch City Defenders "debtors prisons" suit (NPR article) - Feb 8, 2015](http://www.npr.org/blogs/codeswitch/2015/02/08/384332798/civil-rights-attorneys-sue-ferguson-over-debtors-prisons)
 
