@@ -27,3 +27,4 @@
 * Washington University in St. Louis
 * University of Missouri - St. Louis
 * St. Louis University
+* Area Resources for Community and Human Services (ARCHS)
