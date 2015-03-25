@@ -12,6 +12,11 @@
 * Center for Experiential Learning, Olin Business School, Washington University in St. Louis
 * St. Louis Economic Development Partnership
 
+### Data Access and Analysis
+* Rise Community Development
+* OpenDataSTL
+* OneSTL Data Portal
+* Universities
 
 # Municipal Courts Policy
 
@@ -24,6 +29,7 @@
 
 * Ferguson Commission
 * Urban League
+* Organization for Black Struggle
 * Washington University in St. Louis
 * University of Missouri - St. Louis
 * St. Louis University
