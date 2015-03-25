@@ -1,10 +1,14 @@
-**9/24/2015** St. Louis County team meets with MacArthur Foundation/Living Cities/Code for America/NNIP at Code for America Summit
+**9/24/2015** St. Louis County/OpenDataSTL team meets with MacArthur Foundation/Living Cities/Code for America/NNIP at Code for America Summit
+
+**9/30/2014** OpenDataSTL monthly meeting, including Code for America Summit recap and discussion about potential brigade involvement in civic tech for social impact project
 
 **10/20/2014** Letter of Intent on civic engagement and tech for municipal court reform submitted to MacArthur Foundation/Living Cities
 
 **12/10/2014** Letter #2 with refined approach submitted to MacArthur Foundation/Living Cities
 
 **12/2014** Follow-up questions and correspondence with funding team and St. Louis County
+
+**12/30/2014** OpenDataSTL 2015 Strategic Planning & Project Brainstorming - support shown for projects related to "municipal courts, warrants, education, data, amnesty info"
 
 **1/6/2015** St. Louis County Municipal Courts agree to open data policy for all municipal violations, searchable by name (currently, the only online access the citizen has to this information is via ticket number lookup and ONLY for tickets that are payable online.)
 
