@@ -18,7 +18,7 @@
 
 **2/4/2015** Proposed project budget (grant + local match) and letters of support submitted to MacArthur Foundation/Living Cities
 
-**2/4/2015** REJIS (Regional Justice Information Service--current IT/data management vendor) agrees to assist with project management and coding expertise
+**2/4/2015** REJIS (Regional Justice Information Service--current IT/data management vendor) offers assistance with project management and coding expertise
 
 **2/11/2015** Live demo from Tyler Technologies (vendor of IMDSPlus) of online records search interface for court docket data, also smartphone adaptable:  https://www.municipalrecordsearch.com/tylerdemo
 
@@ -26,4 +26,4 @@
 
 **2/23/2015** St. Louis County emails current news on municipal court reform and project update to MacArthur Foundation/Living Cities 
 
-**3/18/2015** St. Louis County plans to go live with online records search interface by April 1
+**3/18/2015** St. Louis County plans to go live with online records search interface in the next month
