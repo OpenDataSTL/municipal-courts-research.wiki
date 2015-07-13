@@ -21,3 +21,5 @@
 [County Law Enforcement Wiki](https://www.reddit.com/r/StLouisMapData/wiki/county_law_enforcement)
 
 [Senate Bill 5 reducing allowable municipal revenue from traffic fines from 30% to 10%](http://www.senate.mo.gov/15info/BTS_Web/Bill.aspx?SessionType=R&BillID=160)
+
+[Gov. Nixon signs bill reforming municipal courts](http://www.bizjournals.com/stlouis/news/2015/07/09/gov-nixon-signs-bill-reforming-municipal-courts.html)
