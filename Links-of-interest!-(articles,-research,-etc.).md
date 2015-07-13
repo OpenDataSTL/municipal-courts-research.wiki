@@ -16,7 +16,7 @@
 
 [Municipal Courts Work Hard to Operate in Secret - Mar 15, 2015](http://www.stltoday.com/news/local/crime-and-courts/municipal-courts-operate-in-secret-and-work-hard-to-keep/article_785bb87d-0b44-5d8f-a4e4-1de3ea38321a.html)
 
-[Judge Brockmeyer Resignations - Mar 17,2015](http://www.bizjournals.com/stlouis/morning_call/2015/03/brockmeyer-resigns-from-fifth-post.html)
+[Judge Brockmeyer Resigns - Mar 17, 2015](http://www.bizjournals.com/stlouis/morning_call/2015/03/brockmeyer-resigns-from-fifth-post.html)
 
 [County Law Enforcement Wiki](https://www.reddit.com/r/StLouisMapData/wiki/county_law_enforcement)
 
