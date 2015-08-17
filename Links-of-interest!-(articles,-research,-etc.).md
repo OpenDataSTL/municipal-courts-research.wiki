@@ -24,4 +24,6 @@
 
 [Gov. Nixon signs bill reforming municipal courts - Jul 9, 2015](http://www.bizjournals.com/stlouis/news/2015/07/09/gov-nixon-signs-bill-reforming-municipal-courts.html)
 
-[One year later - Aug 6, 2015](http://money.cnn.com/2015/08/06/news/ferguson-arrest-warrants/)
+[One year later, CNN Money - Aug 6, 2015](http://money.cnn.com/2015/08/06/news/ferguson-arrest-warrants/)
+
+[One year later, Wash Post - Aug 10, 2015](https://www.washingtonpost.com/news/the-watch/wp/2015/08/10/st-louis-county-a-year-later/)
