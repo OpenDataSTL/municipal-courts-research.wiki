@@ -29,3 +29,5 @@
 [One year later, Wash Post - Aug 10, 2015](https://www.washingtonpost.com/news/the-watch/wp/2015/08/10/st-louis-county-a-year-later/)
 
 [Post-Dispatch Op-Ed on Muni Courts' Closed Door Meeting Regarding Senate Bill 5 Implementation - Aug 17, 2015](http://www.stltoday.com/news/opinion/columns/the-platform/editorial-fake-committee-makes-real-muni-court-reform-more-likely/article_db198922-f37a-5d78-892f-ae54870793ad.html)
+
+[St. Joseph (St. Charles County) City Council votes to repeal some municipal court fees in response to SB5 - Aug 17, 2015](http://www.newspressnow.com/news/local_news/article_5f4324f9-9240-5495-ab55-55ea20e9939a.html)
