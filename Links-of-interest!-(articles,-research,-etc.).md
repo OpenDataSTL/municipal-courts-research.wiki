@@ -27,3 +27,5 @@
 [One year later, CNN Money - Aug 6, 2015](http://money.cnn.com/2015/08/06/news/ferguson-arrest-warrants/)
 
 [One year later, Wash Post - Aug 10, 2015](https://www.washingtonpost.com/news/the-watch/wp/2015/08/10/st-louis-county-a-year-later/)
+
+[Post-Dispatch Op-Ed on Muni Courts' Closed Door Meeting Regarding Senate Bill 5 Implementation - Aug 17, 2015](http://www.stltoday.com/news/opinion/columns/the-platform/editorial-fake-committee-makes-real-muni-court-reform-more-likely/article_db198922-f37a-5d78-892f-ae54870793ad.html)
