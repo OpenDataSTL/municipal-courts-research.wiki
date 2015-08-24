@@ -31,3 +31,5 @@
 [Post-Dispatch Op-Ed on Muni Courts' Closed Door Meeting Regarding Senate Bill 5 Implementation - Aug 17, 2015](http://www.stltoday.com/news/opinion/columns/the-platform/editorial-fake-committee-makes-real-muni-court-reform-more-likely/article_db198922-f37a-5d78-892f-ae54870793ad.html)
 
 [St. Joseph (St. Charles County) City Council votes to repeal some municipal court fees in response to SB5 - Aug 17, 2015](http://www.newspressnow.com/news/local_news/article_5f4324f9-9240-5495-ab55-55ea20e9939a.html)
+
+[4 St. Louis County courts dismiss warrants and failure-to-appear charges - Aug 23, 2015](http://www.stltoday.com/news/local/crime-and-courts/muni-court-reform-law-takes-effect-friday-many-warrants-fines/article_a790197b-b58b-548a-9616-934a36649358.html)
