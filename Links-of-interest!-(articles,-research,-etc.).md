@@ -1,3 +1,5 @@
+[Letter to Municipal Courts from County Judge McShane to correct illegal practices - Jul 1, 2014](http://www.stltoday.com/news/local/crime-and-courts/municipal-court-judges-in-st-louis-county-are-told-to/article_e965d081-758d-500a-abb7-a054916edad2.html)
+
 [Arch City Defenders White Paper - Aug 12, 2014](http://03a5010.netsolhost.com/WordPress/wp-content/uploads/2014/11/ArchCity-Defenders-Municipal-Courts-Whitepaper.pdf)
 
 [Driving While Black in Ferguson - Aug 14, 2014](http://www.newsweek.com/ferguson-profiling-police-courts-shooting-264744)
