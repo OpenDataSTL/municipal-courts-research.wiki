@@ -35,3 +35,5 @@
 [St. Joseph (St. Charles County) City Council votes to repeal some municipal court fees in response to SB5 - Aug 17, 2015](http://www.newspressnow.com/news/local_news/article_5f4324f9-9240-5495-ab55-55ea20e9939a.html)
 
 [4 St. Louis County courts dismiss warrants and failure-to-appear charges - Aug 23, 2015](http://www.stltoday.com/news/local/crime-and-courts/muni-court-reform-law-takes-effect-friday-many-warrants-fines/article_a790197b-b58b-548a-9616-934a36649358.html)
+
+[Ferguson Commission Signature Calls to Action - Sep 2, 2015](http://stlpositivechange.org/sites/default/files/082515_Signature%20Calls%20to%20Action_FullOnly.pdf)
