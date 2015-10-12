@@ -42,4 +42,4 @@
 
 [Code for America Safety & Justice Focus Area - Info and Apps - Sep 10, 2015](http://www.codeforamerica.org/our-work/focus-areas/safety-justice/)
 
-[One year later, municipal court revenue down - Oct 12, 2015] (http://www.stltoday.com/news/local/crime-and-courts/amid-reforms-municipal-court-traffic-cases-and-revenue-plummet-in/article_ff05a899-1964-5396-a7e6-346fdec118a7.html)
+[One year later, overall St. Louis County municipal court revenue down - Oct 12, 2015] (http://www.stltoday.com/news/local/crime-and-courts/amid-reforms-municipal-court-traffic-cases-and-revenue-plummet-in/article_ff05a899-1964-5396-a7e6-346fdec118a7.html)
