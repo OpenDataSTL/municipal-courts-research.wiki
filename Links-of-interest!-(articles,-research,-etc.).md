@@ -20,6 +20,8 @@
 
 [Judge Brockmeyer Resigns - Mar 17, 2015](http://www.bizjournals.com/stlouis/morning_call/2015/03/brockmeyer-resigns-from-fifth-post.html)
 
+[A Web of Lawyers as Prosecutors, Defense Attorneys, and Judges - Mar 29, 2015](http://www.stltoday.com/news/local/crime-and-courts/a-web-of-lawyers-play-different-roles-in-different-courts/article_b61728d1-09b0-567f-9ff4-919cf4e34649.html)
+
 [County Law Enforcement Wiki](https://www.reddit.com/r/StLouisMapData/wiki/county_law_enforcement)
 
 [Senate Bill 5 reducing allowable municipal revenue from traffic fines from 30% to 10%](http://www.senate.mo.gov/15info/BTS_Web/Bill.aspx?SessionType=R&BillID=160)
